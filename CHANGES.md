@@ -28,6 +28,12 @@ fixes and its behaviour change.
   Seneca 4", and the explanation "Seneca 3 and 4" by "Seneca 4". The
   example `seneca-3-and-4.js` is removed. The examples load
   `@seneca/entity` and use `await seneca.ready()`.
+* The repository has an `.nvmrc` that selects Node.js 24.
+* The tests use `node:assert/strict` instead of `assert`. In the test
+  `note list and values have different namespaces` the stored note is
+  the number `2` and the list is `[1]`, the values that `value:2` and
+  `value:1` give in a message pattern. The loose checks expected the
+  strings `'2'` and `['1']`. The other checks are unchanged.
 
 ## 1.1.0 2026-10-08
 
