@@ -28,6 +28,7 @@ fixes and its behaviour change.
   Seneca 4", and the explanation "Seneca 3 and 4" by "Seneca 4". The
   example `seneca-3-and-4.js` is removed. The examples load
   `@seneca/entity` and use `await seneca.ready()`.
+* The repository has an `.nvmrc` that selects Node.js 24.
 
 ## 1.1.0 2026-10-08
 
