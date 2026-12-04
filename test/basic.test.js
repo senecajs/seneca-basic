@@ -1,7 +1,7 @@
 "use strict";
 
 const { describe, it: node_it } = require("node:test");
-const Assert = require("assert");
+const Assert = require("node:assert/strict");
 
 const Async = require("async");
 const Seneca = require("seneca");
@@ -128,7 +128,7 @@ describe("seneca.basic", function() {
           ) {
             Assert.equal(err, null);
             Assert.ok(response);
-            Assert.equal(response.value, "2");
+            Assert.equal(response.value, 2);
             next();
           });
         },
@@ -139,7 +139,7 @@ describe("seneca.basic", function() {
           ) {
             Assert.equal(err, null);
             Assert.ok(response);
-            Assert.deepEqual(response, ["1"]);
+            Assert.deepEqual(response, [1]);
             next();
           });
         }
