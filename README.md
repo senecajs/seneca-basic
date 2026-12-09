@@ -99,7 +99,7 @@ discovered, replaced and moved like any other Seneca action. See
 
 * Questions and bug reports: [GitHub issues](https://github.com/senecajs/seneca-basic/issues).
 * Seneca documentation: [senecajs.org](https://senecajs.org) and the
-  [Seneca 4 documentation](https://github.com/senecajs/seneca/blob/master/docs/README.md).
+  [Seneca 4 documentation](https://github.com/senecajs/seneca/blob/main/docs/README.md).
 * Commercial support: [Voxgig](https://www.voxgig.com).
 
 ## API
@@ -154,8 +154,7 @@ npm install
 ```
 
 `npm run maintain` runs the repository hygiene checks of
-`@seneca/maintain`; they are kept out of `npm test` because the default
-branch check expects `main` while this repository uses `master`. Format
+`@seneca/maintain`; they are kept out of `npm test`. Format
 code with `npm run prettier`. The continuous integration workflow is
 delivered as a patch in [.patches](.patches/README.md)
 (`git am .patches/*.patch`), because workflow files need a GitHub
